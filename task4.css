@@ -1,0 +1,58 @@
+body {
+  font-family: "Cairo", sans-serif;
+  background: linear-gradient(135deg, #f6f8fb, #e9efff);
+  color: #333;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #2d4cc8;
+  margin-bottom: 5px;
+}
+
+.students {
+  display: flex;
+  flex-wrap: wrap; /* ✅ عشان بعد كل 3 يبدأ صف جديد */
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.student {
+  background: #fff;
+  width: 300px; /* ✅ حجم الكارت */
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: all 0.3s ease;
+  text-align: left;
+  border: 2px solid #eef2ff;
+}
+
+.student:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-color: #c9d6ff;
+}
+
+.student h3 {
+  margin: 8px 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.student h3:last-child {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #1e40af;
+  text-align: center;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  width: 80%;
+  margin: 30px auto;
+}
